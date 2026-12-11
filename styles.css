@@ -217,3 +217,7 @@ section{padding:84px 0}
   .nav{padding-left:16px;padding-right:16px}
 }
 body{overflow-x:hidden}
+
+/* телефон: имя в шапке видно, кнопка обсуждения на первом экране */
+@media (max-width:380px) and (min-width:341px){.logo span.nm{display:inline}}
+@media (max-width:560px){.hero{padding-top:24px}.hero__sub{font-size:16.5px;margin:14px 0 20px;line-height:1.5}}
