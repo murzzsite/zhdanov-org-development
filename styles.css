@@ -221,3 +221,9 @@ body{overflow-x:hidden}
 /* телефон: имя в шапке видно, кнопка обсуждения на первом экране */
 @media (max-width:380px) and (min-width:341px){.logo span.nm{display:inline}}
 @media (max-width:560px){.hero{padding-top:24px}.hero__sub{font-size:16.5px;margin:14px 0 20px;line-height:1.5}}
+
+/* подарочный сертификат */
+.gift{display:grid;grid-template-columns:1fr 1.1fr;gap:clamp(24px,5vw,56px);align-items:center}
+.gift .lead{margin-bottom:24px}
+.gift img{display:block;width:100%;height:auto;border-radius:16px;border:1px solid rgba(20,30,40,.1);box-shadow:0 14px 44px rgba(20,30,40,.14)}
+@media (max-width:860px){.gift{grid-template-columns:1fr}.gift .btn{width:100%}}
