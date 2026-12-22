@@ -28,6 +28,9 @@
     const payload = {};
     new FormData(form).forEach((v, k) => { payload[k] = v; });
     if (payload._gotcha) return;
+    if (new URLSearchParams(location.search).get("utm_source") === "max_predprinimateli") {
+      payload.source = "MAX / Предприниматели РФ / стратегическая сессия";
+    }
     if (!payload.name || !payload.contact) {
       alert('Заполните имя и контакт для связи');
       return;
